@@ -57,8 +57,7 @@ Run `token-count-lite --help` to see every option.
 
 ## Good to know
 
-- It never changes your input. It writes a new file, and it will not replace a file that is already there unless you add `--overwrite`.
-- New files are written to a temporary name first and then moved into place, so a crash never leaves a half-written file.
+- It only reads. It prints the results (add `--json` for scripts) and never changes or writes files.
 - Exit codes: `0` all good, `1` some items failed or need a look, `2` bad input or options. Handy in scripts and CI.
 - Add `-v` to see what it is doing.
 

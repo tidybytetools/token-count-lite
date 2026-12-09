@@ -11,4 +11,4 @@ https://github.com/tidybytetools/token-count-lite/security/advisories/new
 
 ## What this tool does
 
-token-count-lite runs on your own computer. It has no accounts, no API keys and no tracking. It never changes your input files; it writes new files and will not replace one that is already there unless you add `--overwrite`. It does not use the internet, except that tiktoken may download its word list once the first time.
+token-count-lite runs on your own computer. It has no accounts, no API keys and no tracking. It only reads and prints results; it never writes or changes files. It does not use the internet, except that tiktoken may download its word list once the first time.
