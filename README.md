@@ -10,14 +10,14 @@
 # token-count-lite
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/token-count-lite/blob/main/LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Tests](https://github.com/tidybytetools/token-count-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/token-count-lite/actions/workflows/tests.yml)
 
 Free tool that counts the tokens in your text or files before you send them to an AI model. Exact for OpenAI models when tiktoken is installed, and a clearly marked estimate when it is not.
 
 Need it at scale in the cloud? The pay-per-use [Count LLM Tokens & Estimate Cost](https://apify.com/tidybytetools/llm-token-counter?utm_source=github&utm_medium=readme&utm_campaign=token-count-lite) on Apify costs $0.0005 per unique text, blank lines and repeats free. It counts for GPT, Claude and Gemini side by side with a built-in price list, and runs big batches from the API or MCP.
 
-Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.9 and newer, on Windows, Mac and Linux.
+Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.10 and newer, on Windows, Mac and Linux.
 
 Also searched as: ES: contador de tokens / PT: contador de tokens / DE: Token-Zähler / FR: compteur de tokens / JA: トークン数カウント
 
