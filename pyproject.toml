@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-count-lite"
+version = "1.0.0"
+description = "Count tokens in text or files before you send them to an AI model. Exact OpenAI counts with tiktoken."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Tidy Byte Tools"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["tokens", "token-counter", "tiktoken", "llm", "openai", "gpt", "prompt", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+exact = ["tiktoken>=0.8"]
+
+[project.urls]
+Homepage = "https://github.com/tidybytetools/token-count-lite"
+Source = "https://github.com/tidybytetools/token-count-lite"
+Issues = "https://github.com/tidybytetools/token-count-lite/issues"
+Changelog = "https://github.com/tidybytetools/token-count-lite/blob/main/CHANGELOG.md"
+Apify = "https://apify.com/tidybytetools/llm-token-counter"
+
+[project.scripts]
+token-count-lite = "token_count_lite:main"
+
+[tool.setuptools]
+py-modules = ["token_count_lite"]

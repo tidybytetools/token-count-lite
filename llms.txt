@@ -1,0 +1,9 @@
+# token-count-lite
+
+> Count tokens in text or files before you send them to an AI model. Exact OpenAI counts with tiktoken.
+
+- Install: pip install git+https://github.com/tidybytetools/token-count-lite
+- Command: token-count-lite --help
+- Exit codes: 0 ok, 1 some items failed, 2 bad input
+- Cloud version (pay per use): https://apify.com/tidybytetools/llm-token-counter
+- License: MIT
